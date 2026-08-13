@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-style-video-call",
+  "version": "2.0.0",
+  "description": "WhatsApp-style chat + audio/video calling app with real accounts and online presence (WebRTC + Socket.IO signaling), deployable on Koyeb, with an Android WebView client",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
